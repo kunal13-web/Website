@@ -79,5 +79,5 @@ contactForm.addEventListener('submit', (e) => {
   const message = fd.get('message') || '';
 
   const text = `Hi Kridha Food Service, my name is ${name} (${phone}).\nI'm interested in: ${interest}.\n${message ? 'Message: ' + message : ''}`;
-  window.open(`https://wa.me/918676068762?text=${encodeURIComponent(text)}`, '_blank');
+  window.location.href = `https://api.whatsapp.com/send?phone=918676068762&text=${encodeURIComponent(text)}`;
 });
